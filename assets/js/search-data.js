@@ -29,6 +29,9 @@ ninja.data = [{
           section: "News",},{id: "news-the-technical-report-of-xiaomi-lens-0-has-been-released",
           title: '🎉 The technical report of Xiaomi-Lens-0 has been released.',
           description: "",
+          section: "News",},{id: "news-two-papers-have-been-accepted-by-aaai-2027",
+          title: '🎉 Two papers have been accepted by AAAI 2027.',
+          description: "",
           section: "News",},{
         id: 'social-email',
         title: 'email',
